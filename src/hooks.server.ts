@@ -14,7 +14,7 @@ if (missing.length) {
 			'Set them when starting the container, for example:',
 			'',
 			`  docker run -e PUBLIC_SHARE=/mnt/share -e PUBLIC_DEST_DIRS=/mnt/dest your-image`,
-			'',
+			''
 		].join('\n') + '\n'
 	);
 	process.exit(1);
