@@ -259,7 +259,7 @@
 		{/if}
 
 		<section
-			class="grid gap-5 lg:grid-cols-[minmax(0,1.35fr)_minmax(18rem,0.85fr)]"
+			class="grid gap-5 lg:grid-cols-[minmax(0,1fr)_auto]"
 			aria-label="File locations"
 		>
 			<FilePanel

@@ -63,7 +63,7 @@
 			{files.length}
 		</span>
 	</div>
-	<ul class="max-h-[34rem] min-h-72 space-y-1 overflow-y-auto bg-slate-950/30 p-3 text-sm">
+	<ul class="max-h-[50vh] min-h-fit space-y-1 overflow-y-auto bg-slate-950/30 p-3 text-sm">
 		{#if onNavigateUp}
 			<li
 				role="option"
